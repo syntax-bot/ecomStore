@@ -1,0 +1,4 @@
+{"type":"UPSERT","payload":{"id":"101","price":"29.99","count":"100","description":"A nice red shirt"}}
+{"type":"GET","payload":{"id":"101"}}
+{"type":"QUERY","payload":{"count":"50"}}
+{"type":"DELETE","payload":{"id":"101"}}
